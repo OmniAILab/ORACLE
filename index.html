@@ -188,11 +188,11 @@ strong{font-weight:600;color:var(--navy)}
 }
 
 /* ---------------- Organizers ---------------- */
-.people{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.75rem 2rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.people{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.75rem 2rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
 .person{display:flex;align-items:center;gap:1.1rem}
 .avatar{ /* round photo framed by a coloured ring */
-  position:relative;flex:0 0 auto;width:96px;height:96px;border-radius:50%;padding:4px;
-  display:grid;grid-template:100%/100%;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.6rem;letter-spacing:.02em;
+  position:relative;flex:0 0 auto;width:104px;height:104px;border-radius:50%;padding:4px;
+  display:grid;grid-template:100%/100%;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.75rem;letter-spacing:.02em;
   color:#fff;background:var(--blue)
 }
 .avatar .initials{grid-area:1/1}
@@ -203,6 +203,12 @@ strong{font-weight:600;color:var(--navy)}
 .people li:nth-child(3n+3) .avatar{background:var(--blue)}
 .person h3{margin:0;font-family:var(--font-display);font-weight:700;font-size:1.2rem;line-height:1.25;color:var(--navy)}
 .person p{margin:.15rem 0 0;color:var(--ink-soft);font-size:1rem;line-height:1.4}
+.person .scholar{
+  display:inline-flex;align-items:center;gap:.35rem;margin-top:.4rem;padding:.15rem 0;
+  font-family:var(--font-display);font-weight:700;font-size:.95rem;color:var(--blue);text-decoration:none
+}
+.person .scholar svg{width:17px;height:17px;flex:0 0 auto}
+.person .scholar:hover{color:var(--blue-dark);text-decoration:underline;text-underline-offset:.2em}
 
 /* ---------------- Programme (empty state) ---------------- */
 .notice{
@@ -385,12 +391,12 @@ strong{font-weight:600;color:var(--navy)}
       <!-- Photos are read from the organisers/ folder next to this file.
            If a photo is missing, the initials are shown instead. -->
       <ul class="people">
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">FR</span><img src="organisers/federico.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Federico Ranaldi</h3><p>University of Rome Tor Vergata</p></div></li>
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">LR</span><img src="organisers/leonardo.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Leonardo Ranaldi</h3><p>University of Edinburgh</p></div></li>
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">GP</span><img src="organisers/giulia.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Giulia Pucci</h3><p>University of Aberdeen</p></div></li>
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">MV</span><img src="organisers/marco.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Marco Valentino</h3><p>University of Sheffield</p></div></li>
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">AB</span><img src="organisers/lexi.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Alexandra Birch</h3><p>University of Edinburgh</p></div></li>
-        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">FZ</span><img src="organisers/fabio.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Fabio Massimo Zanzotto</h3><p>University of Rome Tor Vergata</p></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">FR</span><img src="organisers/federico.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Federico Ranaldi</h3><p>University of Rome Tor Vergata</p><a class="scholar" href="https://scholar.google.com/citations?user=4hU1e4AAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Federico Ranaldi on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">LR</span><img src="organisers/leonardo.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Leonardo Ranaldi</h3><p>University of Edinburgh</p><a class="scholar" href="https://scholar.google.com/citations?user=u2FWGIIAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Leonardo Ranaldi on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">GP</span><img src="organisers/giulia.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Giulia Pucci</h3><p>University of Aberdeen</p><a class="scholar" href="https://scholar.google.com/citations?user=FGRnGL8AAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Giulia Pucci on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">MV</span><img src="organisers/marco.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Marco Valentino</h3><p>University of Sheffield</p><a class="scholar" href="https://scholar.google.com/citations?user=nnaBYcIAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Marco Valentino on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">AB</span><img src="organisers/lexi.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Alexandra Birch</h3><p>University of Edinburgh</p><a class="scholar" href="https://scholar.google.com/citations?user=gZOV9kMAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Alexandra Birch on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
+        <li class="person"><span class="avatar"><span class="initials" aria-hidden="true">FZ</span><img src="organisers/fabio.png" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.remove()"></span><div><h3>Fabio Massimo Zanzotto</h3><p>University of Rome Tor Vergata</p><a class="scholar" href="https://scholar.google.com/citations?user=azv7Qr4AAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Fabio Massimo Zanzotto on Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>Google Scholar</a></div></li>
       </ul>
     </div>
   </section>
